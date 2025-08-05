@@ -11,7 +11,7 @@ import org.junit.jupiter.api.Test;
  *
  * @author fsmol
  */
-public class ClientTest {
+class ClientTest {
     @Test
     void testAllArgsConstructor() {
         Client client = new Client(

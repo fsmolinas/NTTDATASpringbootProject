@@ -12,7 +12,7 @@ import org.junit.jupiter.api.Test;
  *
  * @author fsmol
  */
-public class DocumentTypeTest {
+class DocumentTypeTest {
     @Test
     void testIsValidWithValidValues() {
         assertTrue(DocumentType.isValid("C"));

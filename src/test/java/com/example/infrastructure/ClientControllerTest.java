@@ -9,7 +9,6 @@ import com.example.application.ValidateInput;
 import com.example.exception.application.ClientNotFoundException;
 import com.example.exception.application.InvalidInputException;
 import com.example.model.Client;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import org.junit.jupiter.api.Test;
@@ -36,8 +35,6 @@ class ClientControllerTest {
 
     @MockBean
     private ValidateInput validateInput;
-
-    private final ObjectMapper objectMapper = new ObjectMapper();
 
     @Test
     void obtenerCliente_DeberiaRetornarClienteCuandoEsExitoso() throws Exception {

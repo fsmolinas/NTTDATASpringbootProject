@@ -13,7 +13,7 @@ import org.junit.jupiter.api.Test;
  *
  * @author fsmol
  */
-class ErrorResposeDTO {
+class ErrorResponseDTOTest {
     @Test
     void shouldSetErrorAndTimestampCorrectly() {
         String errorMessage = "Error de prueba";
