@@ -1,0 +1,12 @@
+com\example\application\ClientService.class
+com\example\infrastructure\ClientController.class
+com\example\application\impl\ValidateInputImpl.class
+com\example\application\ValidateInput.class
+com\example\exception\application\ClientNotFoundException.class
+com\example\model\DocumentType.class
+com\example\exception\infrastructure\ApiExceptionHandler.class
+com\example\exception\application\InvalidInputException.class
+com\example\BasicApplication.class
+com\example\exception\model\ErrorResponseDTO.class
+com\example\application\impl\ClientServiceImpl.class
+com\example\model\Client.class

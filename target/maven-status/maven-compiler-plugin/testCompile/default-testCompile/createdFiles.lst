@@ -1,0 +1,8 @@
+com\example\model\ClientTest.class
+com\example\application\impl\ClientServiceImplTest.class
+com\example\exception\infrastructure\ApiExceptionHandlerTest.class
+com\example\exception\model\ErrorResposeDTO.class
+com\example\BasicApplicationTests.class
+com\example\infrastructure\ClientControllerTest.class
+com\example\application\impl\ValidateInputImplTest.class
+com\example\model\DocumentTypeTest.class
